@@ -1129,3 +1129,21 @@ body main {
     display: block;
     margin: 10px auto 0;
 }
+
+/* Galerie JobBoard */
+
+#jobboard-slide {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    border-radius: 16px;
+    cursor: zoom-in;
+}
+
+#jobboard-caption {
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 10px;
+    margin: 0;
+}
