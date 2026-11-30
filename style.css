@@ -1147,3 +1147,49 @@ body main {
     padding: 10px;
     margin: 0;
 }
+
+/* Capture Sysadmin */
+
+.project-image:has(.sysadmin-caption) {
+    align-self: start;
+    margin-top: 60px;
+}
+
+.project-image img[src*="sysadmin"] {
+    width: 100%;
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+}
+
+.project-image img[src*="sysadmin"]:hover {
+    transform: scale(1.03);
+}
+
+.sysadmin-caption {
+    text-align: center;
+    font-size: 0.85rem;
+    margin-top: 15px;
+    color: #87566b;
+}
+
+/* Présentation du terminal Sysadmin */
+
+.project-image:has(.sysadmin-caption) {
+    align-self: center;
+    margin-top: 0;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.35);
+    border-radius: 24px;
+}
+
+.project-image img[src*="sysadmin"] {
+    display: block;
+    width: 100%;
+    border: 0;
+    border-radius: 12px;
+}
+
+.sysadmin-caption {
+    font-size: 0.85rem;
+    line-height: 1.5;
+}

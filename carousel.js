@@ -142,3 +142,37 @@ createCarousel(
     "game-caption",
     gameSlides
 );
+
+// Agrandissement de la capture Sysadmin
+const sysadminImage = document.querySelector(
+    'img[src="images/sysadmin-gateway.png"]'
+);
+
+if (sysadminImage) {
+    const dialog = document.createElement("dialog");
+    dialog.className = "game-lightbox";
+
+    const largeImage = document.createElement("img");
+    largeImage.src = sysadminImage.src;
+    largeImage.alt = sysadminImage.alt;
+
+    const closeButton = document.createElement("button");
+    closeButton.className = "btn";
+    closeButton.textContent = "Fermer";
+
+    dialog.append(largeImage, closeButton);
+    document.body.appendChild(dialog);
+
+    sysadminImage.closest("a").addEventListener("click", event => {
+        event.preventDefault();
+        dialog.showModal();
+    });
+
+    closeButton.addEventListener("click", () => {
+        dialog.close();
+    });
+
+    dialog.addEventListener("click", event => {
+        if (event.target === dialog) dialog.close();
+    });
+}
