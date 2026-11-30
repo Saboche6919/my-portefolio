@@ -98,10 +98,18 @@
         <!-- Projet 2 : The Last Stand -->
         <section class="project project-reverse">
             <div class="project-image">
-                <div class="project-placeholder">
-                    <span>JAVA</span>
-                    <p>The Last Stand</p>
-                    <p>RPG 2D au tour par tour</p>
+                <div class="game-carousel">
+                    <img id="game-slide"
+                         src="images/the-last-stand-selection.png"
+                         alt="Sélection des héros de The Last Stand">
+
+                    <button class="carousel-prev" type="button"
+                            aria-label="Image précédente">❮</button>
+
+                    <button class="carousel-next" type="button"
+                            aria-label="Image suivante">❯</button>
+
+                    <p id="game-caption">Sélection des héros</p>
                 </div>
             </div>
 
@@ -137,8 +145,15 @@
 
                 <h3>Technologies utilisées</h3>
                 <p class="project-tools">
-                    Java · POO · UML · Design Patterns · Git
+                    Java · JavaFX · POO · UML · Design Patterns · Git
                 </p>
+
+                <a class="btn project-button"
+                   href="https://github.com/EpitechMscProPromo2029/T-JAV-501-LYN-5-1-2d_game-1"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Voir le code sur GitHub
+                </a>
             </div>
         </section>
 
@@ -308,5 +323,6 @@
         </section>
 
     </main>
+    <script src="carousel.js"></script>
 </body>
 </html>
